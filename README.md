@@ -13,4 +13,4 @@ IT engineer working across the whole stack: systems and infrastructure, networki
 
 #### 📫 Get in touch
 
-Open an issue on any of my repos.
+Connect with me on [LinkedIn](https://www.linkedin.com/in/yuki-katayama-aa577916b/), or open an issue on any of my repos.
